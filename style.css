@@ -1,12 +1,12 @@
-/* 맛집 리스트 - 따뜻한 톤 */
+/* 맛집 리스트 - 파란 톤 */
 :root {
-    --bg: #faf8f5;
+    --bg: #f4f7fb;
     --card-bg: #fff;
     --text: #2c2c2c;
     --text-muted: #6b6b6b;
-    --accent: #c45c26;
-    --accent-soft: #e8a87c;
-    --border: #e8e4df;
+    --accent: #2563eb;
+    --accent-soft: #93c5fd;
+    --border: #e0e7ef;
     --shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
     --radius: 12px;
     --font-sans: "Pretendard", "Malgun Gothic", sans-serif;
@@ -30,11 +30,11 @@ body {
 
 /* Header */
 .header {
-    background: linear-gradient(135deg, #c45c26 0%, #e07d3a 100%);
+    background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
     color: #fff;
     padding: 2rem 1.5rem;
     text-align: center;
-    box-shadow: 0 4px 20px rgba(196, 92, 38, 0.25);
+    box-shadow: 0 4px 20px rgba(37, 99, 235, 0.3);
 }
 
 .logo {
@@ -114,7 +114,7 @@ body {
 .search-input:focus {
     outline: none;
     border-color: var(--accent);
-    box-shadow: 0 0 0 3px rgba(196, 92, 38, 0.15);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
 }
 
 /* Restaurant list */
